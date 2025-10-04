@@ -8,6 +8,13 @@ Discussion on Recent Literature
 ## Aim
 - Validate the causal factors (i.e, readability, security, maintainability) the model (i.e gpt-oss, llama3) uses to complete a software task (i.e, code generation, test case generation, summarization)
 
+## Research questions
+
+1. Factor generation validation (introspection) (factor cluster) <-factor robustness <- Topic model technique
+2. Graph robustness <- Graph distance
+3. Judgment alignment <- user study <- counterfactual questions
+4. Generalization <- testing different software tasks and software problems
+
 - Validate that the model is able to generate a factor list, i.e, the JSON array with the set of correlated / non-correlated variables for a causal graph (e.g, maintainability, error handling, readability). 
 
 - Validate the proposed causal graph given a set of factors. The causal graph consists of variables as nodes and edges, indicating the influence between them.
