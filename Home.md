@@ -14,7 +14,7 @@ Discussion on Recent Literature
 
 > **RQ1.1** What is the graph robustness for each model <introduce a benchmark>
 
->**RQ1.3.** How to use the casual graph to generate counterfactual explanations?
+>**RQ1.2.** How to use the casual graph to generate counterfactual explanations?
 
 **RQ2**  How effective is a model to generate counterfactuals?
 > **RQ2.1** What is the quality of the generated counterfactuals on an empirical evaluation?
