@@ -10,7 +10,7 @@ Discussion on Recent Literature
 
 ## Research questions
 
-**RQ1.** How effective is a model to generate causal graph for SE?
+**RQ1** How effective is a model to generate causal graph for SE?
 
 > **RQ1.1** What is the graph robustness for each model <introduce a benchmark>
 
@@ -21,6 +21,13 @@ Discussion on Recent Literature
 
 > **RQ2.2**  What is the quality of the generated counterfactuals. Qualitative evlauation. Evaluate the interpretability quality. <- User study 
 
+
+Experiment 1: Comparing LLMs to find what LLMs works best for generating code-based self-interpretability (under our definition of self-interpretability). 
+ 
+Experiment 2: Making humans to evaluate the quality of the generated graph, by showing them the snippet and the generated causal graph explaining the generation of such snippet. 
+ 
+Experiment 3: Making humans to evaluate the quality of the generated counterfactuals. Need a set of counterfactual explanations and the human should decide if the explanation is high quality or not for a given snippet and model. 
+ 
 
 1. Factor generation validation (introspection) (factor cluster) <-factor robustness <- Topic model technique
 2. Graph robustness <- Graph distance
