@@ -19,7 +19,7 @@ Discussion on Recent Literature
 >**RQ1.3.** How to use the casual graph to generate counterfactual explanations?
 
 **RQ2**  How effective is a model to generate counterfactuals?
-> RQ2.1** Counterfactual behnckmaring
+> **RQ2.1** Counterfactual benchmarking
 
 > **RQ2.2**  What is the quality of the generated counterfactuals. Evaluate the interpretability quality. <- User study 
 
