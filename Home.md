@@ -14,14 +14,12 @@ Discussion on Recent Literature
 
 > **RQ1.1** What is the graph robustness for each model <introduce a benchmark>
 
->**RQ1.2** To what extend a model for code can generate a causal graph via introspection?
-
 >**RQ1.3.** How to use the casual graph to generate counterfactual explanations?
 
 **RQ2**  How effective is a model to generate counterfactuals?
-> **RQ2.1** Counterfactual benchmarking
+> **RQ2.1** What is the quality of the generated counterfactuals on an empirical evaluation?
 
-> **RQ2.2**  What is the quality of the generated counterfactuals. Evaluate the interpretability quality. <- User study 
+> **RQ2.2**  What is the quality of the generated counterfactuals. Qualitative evlauation. Evaluate the interpretability quality. <- User study 
 
 
 1. Factor generation validation (introspection) (factor cluster) <-factor robustness <- Topic model technique
