@@ -10,6 +10,15 @@ Discussion on Recent Literature
 
 ## Research questions
 
+**RQ1.** How effective is a model to generate causal factors for SE?
+**RQ2**. Which causal factors  on code generation, test case generation, summarization
+**RQ3.** To what extend a model for code can generate a causal graph via introspection?
+**RQ4.** How to use the casual graph to generate counterfactual explanations?
+**RQ5**  What is the performance for each model on generating causal graphs?
+> **RQ5.1** What is the graph robustness for each model <introduce a benchmark>
+> **RQ5.2**  What is the quality of the generated counterfactuals. Evaluate the interpretability quality. <- User study 
+
+
 1. Factor generation validation (introspection) (factor cluster) <-factor robustness <- Topic model technique
 2. Graph robustness <- Graph distance
 3. Judgment alignment <- user study <- counterfactual questions
