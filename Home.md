@@ -18,9 +18,9 @@ Discussion on Recent Literature
 
 >**RQ1.3.** How to use the casual graph to generate counterfactual explanations?
 
-**RQ5**  What is the performance for each model on generating causal graphs?
-> **RQ5.1** What is the graph robustness for each model <introduce a benchmark>
-> **RQ5.2**  What is the quality of the generated counterfactuals. Evaluate the interpretability quality. <- User study 
+**RQ2**  What is the performance for each model on generating causal graphs?
+> **RQ2.1** What is the graph robustness for each model <introduce a benchmark>
+> **RQ2.2**  What is the quality of the generated counterfactuals. Evaluate the interpretability quality. <- User study 
 
 
 1. Factor generation validation (introspection) (factor cluster) <-factor robustness <- Topic model technique
