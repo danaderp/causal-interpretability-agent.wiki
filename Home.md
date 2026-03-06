@@ -23,7 +23,7 @@ Discussion on Recent Literature
 
 ## Experiments
 
-*Experiment 1:* Comparing LLMs to find what LLMs works best for generating code-based self-interpretability (under our definition of self-interpretability). 
+*Experiment 1:* Comparing LLMs to find what LLMs works best for generating code-based self-interpretability (under our definition of self-interpretability). This experiment includes: robustness, entropy of generated graphs, distance metrics, a categorization of possible factors, etc.
  
 *Experiment 2:* Making humans to evaluate the quality of the generated graph, by showing them the snippet and the generated causal graph explaining the generation of such snippet. 
  
