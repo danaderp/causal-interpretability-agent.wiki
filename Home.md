@@ -38,7 +38,7 @@ Discussion on Recent Literature
 - Validate that the model is able to generate a factor list, i.e, the JSON array with the set of correlated / non-correlated variables for a causal graph (e.g, maintainability, error handling, readability). 
 
 - Validate the proposed causal graph given a set of factors. The causal graph consists of variables as nodes and edges, indicating the influence between them.
-## Experimental setup
+## Experiment 1 setup
 ### Stage 1
 We are creating a set of outputs from the introspection experiment using two models [gp-oss, llama3] for each model, we are asking. Introspection is the process by which the model explains the neuron activation by itself.
 1. Generate code
