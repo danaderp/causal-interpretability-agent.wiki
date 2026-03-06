@@ -20,6 +20,7 @@ Discussion on Recent Literature
 
 **RQ2**  What is the performance for each model on generating causal graphs?
 > **RQ2.1** What is the graph robustness for each model <introduce a benchmark>
+
 > **RQ2.2**  What is the quality of the generated counterfactuals. Evaluate the interpretability quality. <- User study 
 
 
