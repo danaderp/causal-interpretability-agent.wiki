@@ -10,7 +10,7 @@ Discussion on Recent Literature
 
 ## Research questions
 
-**RQ1.** How effective is a model to generate causal factors for SE?
+**RQ1.** How effective is a model to generate causal graph for SE?
 
 >**RQ1.1**. Which causal factors  on code generation, test case generation, summarization
 
@@ -18,7 +18,7 @@ Discussion on Recent Literature
 
 >**RQ1.3.** How to use the casual graph to generate counterfactual explanations?
 
-**RQ2**  What is the performance for each model on generating causal graphs?
+**RQ2**  How effective is a model to generate counterfactuals?
 > **RQ2.1** What is the graph robustness for each model <introduce a benchmark>
 
 > **RQ2.2**  What is the quality of the generated counterfactuals. Evaluate the interpretability quality. <- User study 
